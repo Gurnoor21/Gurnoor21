@@ -58,3 +58,10 @@ A computer vision and deep learning application for vehicle damage detection, co
 <p align="center">
   Exploring the intersection of Artificial Intelligence, Research and Software Engineering.
 </p>
+### 🤝 Connect with Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/gurnoor-singh-jabbara-40b899233/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
